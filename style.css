@@ -1,0 +1,38 @@
+body {
+    justify-content: center;
+    background: linear-gradient(to right bottom, lightblue, purple);
+    min-height: 100vh;
+    display: flex;
+    margin: 0;
+    align-items: center;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color:rgb(236, 215, 255);
+    font-size: 35px;
+}
+
+.container {
+    padding: 5px;
+    align-items: center;
+    display: flex;
+    font-family: monospace;
+    align-items: center;
+    flex-direction: column;
+}
+
+.temp-container {
+    width: 100%;
+    font-family: monospace;
+    font-size: large;
+    padding: 15px;
+    color: aliceblue;
+}
+
+.input {
+    font-family: monospace;
+    float: right;
+    padding: 5px;
+
+}
